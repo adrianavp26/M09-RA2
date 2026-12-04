@@ -1,4 +1,5 @@
 
+
 public class Organitzador {
     public static void main(String[] args) {
         Esdeveniment esdeveniment = new Esdeveniment(5);
